@@ -1,0 +1,309 @@
+{
+	"info": {
+		"_postman_id": "3b0bb03c-4b44-4782-b392-51c2dbddd94a",
+		"name": "centre-programm service collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "40018986"
+	},
+	"item": [
+		{
+			"name": "register",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"abc@mail.ru\",\n    \"gender\": \"male\",\n    \"password\": \"lass\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8877/api/registration",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8877",
+					"path": [
+						"api",
+						"registration"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add task",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"abc@mail.ru\",\n    \"gender\": \"male\",\n    \"password\": \"lass\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8877/api/registration",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8877",
+					"path": [
+						"api",
+						"registration"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"email\": \"abc@mail.ru\",\n    \"gender\": \"male\",\n    \"password\": \"lass\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8877/api/registration",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8877",
+					"path": [
+						"api",
+						"registration"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "logout",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "show task",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "index of tasks",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:8877/api/tasks?anna=",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8877",
+					"path": [
+						"api",
+						"tasks"
+					],
+					"query": [
+						{
+							"key": "assigner_ids[]",
+							"value": "",
+							"disabled": true
+						},
+						{
+							"key": "assigner_ids[]",
+							"value": "",
+							"disabled": true
+						},
+						{
+							"key": "statuses[]",
+							"value": "done",
+							"disabled": true
+						},
+						{
+							"key": "sort_by",
+							"value": "ended_at",
+							"disabled": true
+						},
+						{
+							"key": "sort_order",
+							"value": "desc",
+							"disabled": true
+						},
+						{
+							"key": "anna",
+							"value": ""
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "task update",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"title\": \"Али великий человек\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8877/api/tasks/26",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8877",
+					"path": [
+						"api",
+						"tasks",
+						"26"
+					],
+					"query": [
+						{
+							"key": "assigner_ids[]",
+							"value": "",
+							"disabled": true
+						},
+						{
+							"key": "assigner_ids[]",
+							"value": "",
+							"disabled": true
+						},
+						{
+							"key": "statuses[]",
+							"value": "done",
+							"disabled": true
+						},
+						{
+							"key": "sort_by",
+							"value": "ended_at",
+							"disabled": true
+						},
+						{
+							"key": "sort_order",
+							"value": "desc",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "task delete",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "formdata",
+					"formdata": []
+				},
+				"url": {
+					"raw": "http://localhost:8877/api/tasks/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8877",
+					"path": [
+						"api",
+						"tasks",
+						"1"
+					],
+					"query": [
+						{
+							"key": "assigner_ids[]",
+							"value": "",
+							"disabled": true
+						},
+						{
+							"key": "assigner_ids[]",
+							"value": "",
+							"disabled": true
+						},
+						{
+							"key": "statuses[]",
+							"value": "done",
+							"disabled": true
+						},
+						{
+							"key": "sort_by",
+							"value": "ended_at",
+							"disabled": true
+						},
+						{
+							"key": "sort_order",
+							"value": "desc",
+							"disabled": true
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
