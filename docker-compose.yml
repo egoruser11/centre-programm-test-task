@@ -1,0 +1,35 @@
+
+services:
+    nginx:
+        image: nginx:latest
+        volumes:
+            - ./:/var/www/
+            - ./docker/nginx/conf.d/:/etc/nginx/conf.d/
+        ports:
+            - "8877:80"
+        depends_on:
+            -   app
+        container_name: service_nginx
+
+    app:
+        build:
+            context: .
+            dockerfile: ./docker/app/Dockerfile
+        volumes:
+            - ./:/var/www/
+        depends_on:
+            - db
+        container_name: service_app
+    db:
+        image: mysql:8.0
+        restart: always
+        volumes:
+            -   ./tmp/db:/var/lib/mysql
+        environment:
+            MYSQL_DATABASE: lardocker
+            MYSQL_ROOT_PASSWORD: root
+        ports:
+            - 8101:3306
+        command: mysqld --character-set-server=utf8 --collation-server=utf8_unicode_ci
+
+
